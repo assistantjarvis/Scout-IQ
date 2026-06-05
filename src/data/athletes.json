@@ -1,0 +1,146 @@
+[
+  {
+    "id": "ath-001",
+    "name": "John Smith",
+    "sport": "Football",
+    "position": "Striker",
+    "age": 22,
+    "stats": { "speed": 94, "stamina": 88, "accuracy": 91 }
+  },
+  {
+    "id": "ath-002",
+    "name": "Aiden Clarke",
+    "sport": "Football",
+    "position": "Winger",
+    "age": 20,
+    "stats": { "speed": 96, "stamina": 82, "accuracy": 86 }
+  },
+  {
+    "id": "ath-003",
+    "name": "Marcus Bennett",
+    "sport": "Football",
+    "position": "Midfielder",
+    "age": 24,
+    "stats": { "speed": 84, "stamina": 93, "accuracy": 88 }
+  },
+  {
+    "id": "ath-004",
+    "name": "Levi Thompson",
+    "sport": "Football",
+    "position": "Defender",
+    "age": 23,
+    "stats": { "speed": 81, "stamina": 90, "accuracy": 79 }
+  },
+  {
+    "id": "ath-005",
+    "name": "Noah Williams",
+    "sport": "Basketball",
+    "position": "Guard",
+    "age": 21,
+    "stats": { "speed": 92, "stamina": 84, "accuracy": 89 }
+  },
+  {
+    "id": "ath-006",
+    "name": "Ethan Johnson",
+    "sport": "Basketball",
+    "position": "Forward",
+    "age": 25,
+    "stats": { "speed": 87, "stamina": 88, "accuracy": 92 }
+  },
+  {
+    "id": "ath-007",
+    "name": "Caleb Turner",
+    "sport": "Basketball",
+    "position": "Center",
+    "age": 26,
+    "stats": { "speed": 78, "stamina": 91, "accuracy": 84 }
+  },
+  {
+    "id": "ath-008",
+    "name": "Owen Davis",
+    "sport": "Basketball",
+    "position": "Guard",
+    "age": 19,
+    "stats": { "speed": 95, "stamina": 80, "accuracy": 87 }
+  },
+  {
+    "id": "ath-009",
+    "name": "Rahul Patel",
+    "sport": "Cricket",
+    "position": "Batsman",
+    "age": 24,
+    "stats": { "speed": 79, "stamina": 87, "accuracy": 95 }
+  },
+  {
+    "id": "ath-010",
+    "name": "Arjun Singh",
+    "sport": "Cricket",
+    "position": "All-rounder",
+    "age": 22,
+    "stats": { "speed": 83, "stamina": 92, "accuracy": 90 }
+  },
+  {
+    "id": "ath-011",
+    "name": "Kabir Khan",
+    "sport": "Cricket",
+    "position": "Bowler",
+    "age": 23,
+    "stats": { "speed": 86, "stamina": 88, "accuracy": 93 }
+  },
+  {
+    "id": "ath-012",
+    "name": "Aditya Verma",
+    "sport": "Cricket",
+    "position": "Wicket Keeper",
+    "age": 21,
+    "stats": { "speed": 82, "stamina": 85, "accuracy": 89 }
+  },
+  {
+    "id": "ath-013",
+    "name": "Jamal Reed",
+    "sport": "Football",
+    "position": "Full Back",
+    "age": 20,
+    "stats": { "speed": 88, "stamina": 86, "accuracy": 78 }
+  },
+  {
+    "id": "ath-014",
+    "name": "Trevor Brooks",
+    "sport": "Basketball",
+    "position": "Wing",
+    "age": 23,
+    "stats": { "speed": 90, "stamina": 85, "accuracy": 85 }
+  },
+  {
+    "id": "ath-015",
+    "name": "Sanjay Mehta",
+    "sport": "Cricket",
+    "position": "Spinner",
+    "age": 25,
+    "stats": { "speed": 77, "stamina": 90, "accuracy": 94 }
+  },
+  {
+    "id": "ath-016",
+    "name": "Mason King",
+    "sport": "Football",
+    "position": "Goalkeeper",
+    "age": 27,
+    "stats": { "speed": 74, "stamina": 83, "accuracy": 96 }
+  },
+  {
+    "id": "ath-017",
+    "name": "Cole Ramirez",
+    "sport": "Basketball",
+    "position": "Center",
+    "age": 24,
+    "stats": { "speed": 80, "stamina": 92, "accuracy": 83 }
+  },
+  {
+    "id": "ath-018",
+    "name": "Imran Ali",
+    "sport": "Cricket",
+    "position": "All-rounder",
+    "age": 22,
+    "stats": { "speed": 85, "stamina": 88, "accuracy": 91 }
+  }
+]
